@@ -1,1 +1,2 @@
-# Edge-mind-simulation
+# EDGE-MINDS 
+Predictive Maintenance system using Edge AI 
